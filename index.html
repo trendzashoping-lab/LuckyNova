@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHION SHOWCASE | 新春品牌精选</title>
+    <meta name="description" content="新春限定多品牌商品展示平台">
+    <link rel="stylesheet" href="style.css">
+    <script src="product.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- 顶部新年祝福 -->
+<div class="top-banner">
+    🧧 好运相伴 · GOOD FORTUNE & BRILLIANT MOMENTS · 璀璨时刻 🧧
+</div>
+
+<!-- 导航栏 -->
+<header class="header">
+    <a href="#home" class="logo">
+        <span class="logo-icon">福</span>
+        <span>LUCKY<br><small>NOVA</small></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navMenu">
+        <a href="#home">首页 HOME</a>
+        <a href="#brands">品牌 BRANDS</a>
+        <a href="#featured">精选商品</a>
+        <a href="#about">关于我们</a>
+        <a href="#contact">联系我们</a>
+    </nav>
+
+    <a href="#brands" class="header-button">探索品牌 ↗</a>
+</header>
+
+<main>
+
+<!-- 新年主视觉 -->
+<section class="hero" id="home">
+
+    <div class="lantern lantern-left">🏮</div>
+    <div class="lantern lantern-right">🏮</div>
+
+    <div class="firework firework-one">✦</div>
+    <div class="firework firework-two">✳</div>
+    <div class="firework firework-three">✧</div>
+
+    <div class="hero-content">
+        <div class="new-year-label">
+            ✨ SPECIAL NEW YEAR EDITION 2027 ✨
+        </div>
+
+        <h1>
+            烟花迎新春<br>
+            <span>好运旺全年！</span>
+        </h1>
+
+        <p>
+            迎接全新的一年，发现更多款式的烟花。
+            精选不同品牌商品，让每一天都有不一样的烟花色彩。
+        </p>
+
+        <a href="#brands" class="hero-button">
+            开启新春探索 <span>→</span>
+        </a>
+
+        <div class="hero-greeting">
+            🧧 新年快乐 · 万事如意 · 好运连连 🧧
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-circle"></div>
+
+        <div class="hero-photo hero-photo-one">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700"
+                 alt="运动鞋精选">
+        </div>
+
+        <div class="hero-photo hero-photo-two">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700"
+                 alt="时尚穿搭">
+        </div>
+
+        <div class="gold-sticker">
+            <span>NEW</span>
+            YEAR
+            <b>2027</b>
+        </div>
+
+        <div class="hero-decoration">福</div>
+    </div>
+
+    <div class="hero-bottom">WELCOME TO THE WORLD OF FIREWORKS ↓</div>
+</section>
+
+<!-- 新年特色 -->
+<section class="benefits">
+    <div>
+        <span>🧧</span>
+        <strong>新春精选</strong>
+        <small>精选不同品牌商品</small>
+    </div>
+
+    <div>
+        <span>✨</span>
+        <strong>威力更足</strong>
+        <small>发现你的个人风格</small>
+    </div>
+
+    <div>
+        <span>🎁</span>
+        <strong>多元品牌</strong>
+        <small>不同品牌自由浏览</small>
+    </div>
+
+    <div>
+        <span>🏮</span>
+        <strong>商品参考</strong>
+        <small>图片及视频展示</small>
+    </div>
+</section>
+
+<!-- 品牌展示 -->
+<section class="brand-section section" id="brands">
+
+    <div class="section-title">
+        <div class="title-tag">OUR FIREWORKS COLLECTION</div>
+        <h2>新春品牌 <span>精选</span></h2>
+        <p>探索烟花系列，发现属于你的精彩。</p>
+    </div>
+
+    <div class="brand-navigation" id="brandNavigation"></div>
+
+    <div class="category-area">
+        <div>
+            <span class="category-heading">商品分类 CATEGORY</span>
+            <div class="category-navigation" id="categoryNavigation"></div>
+        </div>
+
+        <span class="product-count" id="productCount"></span>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="empty-message" id="emptyMessage" hidden>
+        <div>🏮</div>
+        <h3>这个分类暂时没有商品</h3>
+        <p>敬请期待更多精选商品。</p>
+    </div>
+
+</section>
+
+
+<!-- 首页随机商品 -->
+<section class="featured-section" id="featured">
+
+    <div class="featured-text">
+        <div class="title-tag">NEW YEAR INSPIRATION</div>
+
+        <h2>烟花耀新年<br><span>财运滚滚来！</span></h2>
+
+        <p>
+            每一次刷新，都有不一样的商品排列。
+            让不同品牌的精选商品带给你新的搭配灵感。
+        </p>
+        <a href="#brands" class="featured-button">
+            查看全部商品 →
+        </a>
+    </div>
+
+    <div class="random-grid" id="randomGrid"></div>
+
+    <div class="featured-decoration">2027</div>
+
+</section>
+
+<!-- 关于我们 -->
+<section class="about-section section" id="about">
+
+    <div class="about-image">
+        <div class="about-image-circle"></div>
+
+        <div class="about-big-character">春</div>
+
+        <div class="about-image-text">
+            HAPPY NEW YEAR<br>
+            HAPPY NEW STYLE
+        </div>
+    </div>
+
+    <div class="about-content">
+
+        <div class="title-tag">ABOUT OUR WEBSITE</div>
+
+        <h2>
+            关于我们<br>
+            <span>让每一次绽放都充满祝福。</span>
+        </h2>
+
+        <p>
+            LUCKYNOVA 是一个专注于烟花产品展示与品牌推广的平台。
+            我们致力于汇集不同系列的烟花产品，让顾客能够轻松浏览烟花款式、
+            产品类别、商品图片、价格及相关展示视频，深入了解每款产品的特色与效果。
+            以「福」为品牌象征，LUCKYNOVA 寓意幸运之星，绽放璀璨光芒，
+            为每一份喜悦增添色彩，为每一个新年带来美好祝福。
+        </p>
+
+        <p>
+            我们专注于烟花产品展示与视觉体验，希望每一位访客都能在这里发现心仪的烟花款式，
+            感受璀璨绽放的魅力，让每一份喜悦都伴随着好运与祝福。
+        </p>
+
+        <div class="about-points">
+            <div>✦ 多品牌商品展示</div>
+            <div>✦ 简单清晰的分类</div>
+            <div>✦ 商品图片与视频参考</div>
+            <div>✦ 方便浏览的响应式设计</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 联系我们 -->
+<section class="contact-section" id="contact">
+
+    <div class="contact-container">
+
+        <div class="title-tag">GET IN TOUCH</div>
+
+        <h2>新的一年，<span>欢迎联系！</span></h2>
+
+        <p>
+            如果你想了解更多品牌及商品资料，
+            欢迎通过以下方式联系我们。
+        </p>
+
+        <div class="contact-grid" id="contactGrid"></div>
+
+        <div class="contact-wish">
+            🧧 祝大家新年快乐 · 万事如意 🧧
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="footer">
+
+    <div class="footer-logo">福 · LUCKY NOVA</div>
+
+    <p>发现新款 · 分享灵感 · 展示品牌</p>
+
+    <div class="footer-links">
+        <a href="#home">首页</a>
+        <a href="#brands">品牌</a>
+        <a href="#about">关于我们</a>
+        <a href="#contact">联系我们</a>
+    </div>
+
+    <small>
+        © <span id="year"></span> The Star Of Luck, Shining With Brilliance.
+    </small>
+
+</footer>
+
+<!-- 商品详情弹窗 -->
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modalClose">×</button>
+
+        <div class="modal-image">
+            <img id="modalImage" src="" alt="商品图片">
+        </div>
+
+        <div class="modal-information">
+
+            <div class="modal-brand" id="modalBrand"></div>
+
+            <h2 id="modalName"></h2>
+
+            <div class="modal-category" id="modalCategory"></div>
+
+            <div class="modal-price" id="modalPrice"></div>
+
+            <p id="modalDescription"></p>
+
+            <div id="videoSection" hidden>
+                <h3>🎬 商品参考视频</h3>
+                <video id="modalVideo" controls playsinline></video>
+            </div>
+
+            <div class="modal-note">
+                温馨提示：本网站仅供商品展示及参考。
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    // 防止页面加载后出现空白的当前年份
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
